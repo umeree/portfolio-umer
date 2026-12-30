@@ -18,11 +18,10 @@ links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', 'false');
 }));
 
-// Theme toggle (remembers the choice; otherwise follows the system)
+// Theme toggle: light by default, remembers the visitor's choice
 const root = document.documentElement;
 document.getElementById('theme-toggle').addEventListener('click', () => {
-  const current = root.getAttribute('data-theme') ||
-    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const current = root.getAttribute('data-theme') || 'light';
   const next = current === 'dark' ? 'light' : 'dark';
   root.setAttribute('data-theme', next);
   localStorage.setItem('theme', next);

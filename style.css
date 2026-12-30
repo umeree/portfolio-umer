@@ -1,6 +1,6 @@
 /* =========================================================
    Umer Nadeem — portfolio
-   Light/dark via prefers-color-scheme, overridable with [data-theme]
+   Light by default; dark only when the visitor picks it ([data-theme="dark"])
    ========================================================= */
 :root {
   --bg: #f7f8fb;
@@ -22,16 +22,6 @@
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Space Grotesk", "Inter", system-ui, sans-serif;
   color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0b1220; --bg-alt: #0e1628; --surface: #111a2e; --surface-2: #16213a;
-    --text: #e7ecf5; --muted: #95a3b9; --line: rgba(231, 236, 245, 0.09);
-    --brand: #60a5fa; --brand-2: #a78bfa; --brand-soft: rgba(96, 165, 250, 0.12); --ok: #4ade80;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -12px rgba(0,0,0,.6);
-    --shadow-lg: 0 30px 60px -20px rgba(0,0,0,.7);
-    color-scheme: dark;
-  }
 }
 :root[data-theme="dark"] {
   --bg: #0b1220; --bg-alt: #0e1628; --surface: #111a2e; --surface-2: #16213a;
@@ -81,10 +71,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ic-moon { display: none; }
 :root[data-theme="dark"] .ic-sun { display: none; }
 :root[data-theme="dark"] .ic-moon { display: block; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .ic-sun { display: none; }
-  :root:not([data-theme="light"]) .ic-moon { display: block; }
-}
 
 /* ---------- hero ---------- */
 .hero { position: relative; padding: 140px 0 40px; overflow: hidden; }
@@ -103,7 +89,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .grad { background: linear-gradient(100deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lead { font-size: clamp(17px, 1.6vw, 19px); color: var(--muted); max-width: 560px; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-.socials { display: flex; align-items: center; gap: 8px; margin-top: 28px; color: var(--muted); }
+.socials { display: flex; align-items: center; gap: 8px; margin-top: 30px; color: var(--muted); }
 .socials a { width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; border: 1px solid var(--line); transition: color .2s, border-color .2s, transform .2s; }
 .socials a:hover { color: var(--brand); border-color: var(--brand); transform: translateY(-2px); }
 .loc { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; font-size: 14px; }
@@ -122,12 +108,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .chip-dot { width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, var(--brand), var(--brand-2)); }
 @keyframes float { 50% { transform: translateY(-10px); } }
 
-/* stats */
-.stats { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-.stats li { display: flex; flex-direction: column; gap: 6px; }
-.stats strong { font-family: var(--display); font-size: clamp(48px, 6vw, 72px); line-height: 1; letter-spacing: -0.03em;
-  background: linear-gradient(100deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.stats span { font-size: 15.5px; color: var(--muted); max-width: 220px; }
+/* stats (compact, inside the hero) */
+.stats { display: flex; flex-wrap: wrap; align-items: stretch; margin-top: 34px; }
+.stats li { display: flex; flex-direction: column; gap: 2px; padding: 0 26px; }
+.stats li:first-child { padding-left: 0; }
+.stats li + li { border-left: 1px solid var(--line); }
+.stats strong { font-family: var(--display); font-size: 30px; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
+.stats span { font-size: 13.5px; color: var(--muted); white-space: nowrap; }
 
 /* ---------- sections ---------- */
 .section { padding: 110px 0; }
@@ -264,7 +251,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero-visual .phone { width: 165px; }
   .phone-front { right: 24px; } .phone-back { right: 160px; top: 60px; }
   .fc-1 { left: 0; bottom: 60px; } .fc-2 { display: none; }
-  .stats { gap: 16px; } .stats span { font-size: 13.5px; }
+  .stats li { padding: 0 16px; } .stats strong { font-size: 26px; } .stats span { font-size: 12.5px; }
   .bento { grid-template-columns: 1fr; }
   .cell-wide { grid-column: auto; }
   .case-copy, .case-feature .case-copy { padding: 24px; }
