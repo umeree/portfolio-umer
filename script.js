@@ -1,87 +1,51 @@
-/* =========================================
-   Mobile Navigation Toggle
-   ========================================= */
-const navMenu = document.getElementById('nav-menu'),
-      navToggle = document.getElementById('nav-toggle'),
-      navClose = document.getElementById('nav-close');
+// Umer Nadeem — portfolio interactions (no dependencies)
 
-// Open Menu
-if (navToggle) {
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.add('show-menu');
-    });
-}
+// Header background after scrolling
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
 
-// Close Menu
-if (navClose) {
-    navClose.addEventListener('click', () => {
-        navMenu.classList.remove('show-menu');
-    });
-}
+// Mobile menu
+const toggle = document.getElementById('nav-toggle');
+const links = document.getElementById('nav-links');
+toggle.addEventListener('click', () => {
+  const open = links.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+});
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  links.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+}));
 
-// Remove Menu on Link Click (Mobile)
-const navLinks = document.querySelectorAll('.nav-link');
-const linkAction = () => {
-    const navMenu = document.getElementById('nav-menu');
-    navMenu.classList.remove('show-menu');
-}
-navLinks.forEach(n => n.addEventListener('click', linkAction));
+// Theme toggle (remembers the choice; otherwise follows the system)
+const root = document.documentElement;
+document.getElementById('theme-toggle').addEventListener('click', () => {
+  const current = root.getAttribute('data-theme') ||
+    (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = current === 'dark' ? 'light' : 'dark';
+  root.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+});
 
+// Reveal on scroll
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  el.style.transitionDelay = `${Math.min((i % 4) * 70, 210)}ms`;
+  io.observe(el);
+});
 
-/* =========================================
-   Change Background Header on Scroll
-   ========================================= */
-const scrollHeader = () => {
-    const header = document.getElementById('header');
-    // When the scroll is greater than 50 viewport height, add the scroll-header class
-    if (this.scrollY >= 50) header.classList.add('scroll-header');
-    else header.classList.remove('scroll-header');
-}
-window.addEventListener('scroll', scrollHeader);
-
-/* =========================================
-   Scroll Sections Active Link
-   ========================================= */
-const sections = document.querySelectorAll('section[id]');
-
-const scrollActive = () => {
-    const scrollDown = window.scrollY;
-
-    sections.forEach(current => {
-        const sectionHeight = current.offsetHeight,
-              sectionTop = current.offsetTop - 100, // offset for header
-              sectionId = current.getAttribute('id'),
-              sectionsClass = document.querySelector('.nav-menu a[href*=' + sectionId + ']');
-
-        if (sectionsClass) {
-            if (scrollDown > sectionTop && scrollDown <= sectionTop + sectionHeight) {
-                sectionsClass.classList.add('active-link');
-            } else {
-                sectionsClass.classList.remove('active-link');
-            }
-        }
-    });
-}
-window.addEventListener('scroll', scrollActive);
-
-
-/* =========================================
-   Scroll Reveal Animations
-   ========================================= */
-function reveal() {
-    var reveals = document.querySelectorAll('.reveal');
-
-    for (var i = 0; i < reveals.length; i++) {
-        var windowHeight = window.innerHeight;
-        var elementTop = reveals[i].getBoundingClientRect().top;
-        var elementVisible = 100; // when to trigger
-
-        if (elementTop < windowHeight - elementVisible) {
-            reveals[i].classList.add('active');
-        }
+// Highlight the current section in the nav
+const navLinks = [...links.querySelectorAll('a')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
     }
-}
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
 
-// Initial check to load elements already in view
-window.addEventListener('scroll', reveal);
-reveal();
+document.getElementById('year').textContent = new Date().getFullYear();

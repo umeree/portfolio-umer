@@ -1,363 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Umer Nadeem | Mobile Developer</title>
-    <meta name="description" content="Portfolio of Umer Nadeem, an expert Flutter Mobile Application Developer specializing in cross-platform apps, AI integration, and Firebase.">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!-- BoxIcons for lightweight icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umer Nadeem · Flutter Developer building AI mobile apps</title>
+  <meta name="description" content="Umer Nadeem is a Flutter developer with 3 years' experience building AI-powered mobile apps. TryWear, ObjectsAI and Habit Tracker are live on Google Play and the App Store.">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+  <meta property="og:title" content="Umer Nadeem · Flutter Developer">
+  <meta property="og:description" content="Flutter developer building AI mobile apps. 3 apps live on Google Play and the App Store.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://umernadeam.com/">
+  <meta property="og:image" content="https://umernadeam.com/assets/trywear-mockup-1.jpg">
+  <link rel="canonical" href="https://umernadeam.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233b82f6'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'%3EUN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // apply saved theme before paint (no flash)
+    (function () { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); })();
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Umer Nadeem","jobTitle":"Flutter Developer","url":"https://umernadeam.com/",
+   "sameAs":["https://www.linkedin.com/in/umery/","https://github.com/umeree"],
+   "alumniOf":"COMSATS University Islamabad","knowsAbout":["Flutter","Dart","Firebase","Mobile app development","AI integration"]}
+  </script>
 </head>
 <body>
 
-    <!-- Header & Navigation -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav-logo">UN.</a>
-            <div class="nav-menu" id="nav-menu">
-                <ul class="nav-list">
-                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
-                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                    <li class="nav-item"><a href="https://www.linkedin.com/in/umery/" target="_blank" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 12px;"><i class='bx bxl-linkedin'></i> Connect</a></li>
-                </ul>
-                <div class="nav-close" id="nav-close">
-                    <i class='bx bx-x'></i>
-                </div>
-            </div>
-            <div class="nav-toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
-        </nav>
-    </header>
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.3V21h-4v-5.9c0-1.4 0-3.2-1.95-3.2-1.96 0-2.25 1.52-2.25 3.1V21H9z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm0 .5 9 6 9-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M4.6 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4zM15 10.8 6.6 2.4l10.3 5.9zm0 2.4-8.4 8.4 10.3-5.9zm4.4-3.3-2.9-1.7-3.2 3.3 3.2 3.3 2.9-1.7c.9-.5.9-1.9 0-3.2z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
 
-    <!-- Main Content -->
-    <main class="main">
-        <!-- Hero Section -->
-        <section class="hero section" id="home">
-            <div class="hero-container container grid">
-                <div class="hero-data reveal">
-                    <span class="hero-greeting">Hi, my name is</span>
-                    <h1 class="hero-name">Umer Nadeem.</h1>
-                    <h2 class="hero-subtitle">I build premium mobile experiences.</h2>
-                    <p class="hero-description">
-                        I'm a Mobile Application Developer specializing in Flutter. I focus on building accessible, human-centered, and production-ready applications with real-time features and complex data architectures from prototype to the App Store.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="https://www.linkedin.com/in/umery/" target="_blank" class="btn btn-primary" aria-label="LinkedIn Profile"><i class='bx bxl-linkedin' ></i> LinkedIn</a>
-                        <a href="Umer%20Nadeem%20Resume.pdf" download class="btn btn-outline" aria-label="Download Resume"><i class='bx bx-download' ></i> Resume</a>
-                    </div>
-                    <div class="hero-social">
-                        <a href="https://github.com/umeree" target="_blank" class="hero-social-link"><i class='bx bxl-github' ></i></a>
-                        <a href="mailto:umernadeam@gmail.com" class="hero-social-link"><i class='bx bx-envelope' ></i></a>
-                    </div>
-                </div>
-                <!-- Abstract decorative element mimicking app dev UI mapping -->
-                <div class="hero-graphics reveal delay-2">
-                    <div class="glass-orb"></div>
-                    <div class="glass-card decorative-card">
-                        <i class='bx bxl-flutter flutter-icon'></i>
-                        <span>Flutter Engineer</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <a class="skip" href="#work">Skip to work</a>
 
-        <!-- About Section -->
-        <section class="about section" id="about">
-            <div class="container reveal">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-container grid">
-                    <div class="about-data">
-                        <p class="about-description">
-                            Hello! My name is Umer, and I enjoy creating things that live on mobile devices. My interest in software development sparked through creating small cross-platform tools to solve everyday problems.
-                        </p>
-                        <p class="about-description">
-                            Today, I am a highly skilled Mobile Application Developer with deep hands-on experience building cross-platform apps. I specialize in the Flutter ecosystem, delivering production-ready applications from prototype to full Play Store and App Store release. My expertise includes architecting applications using Clean Architecture, integrating complex backend services (Firebase/REST), leading real-time data flows, and optimizing UI/UX for seamless performance across devices.
-                        </p>
-                        <p class="about-description">
-                            I recently completed my Bachelor of Science in Computer Science from COMSATS University, where I also served as General Manager of the ACM International Society.
-                        </p>
-                    </div>
-                    <div class="about-image">
-                        <div class="image-wrapper">
-                            <img src="assets/Umer.jpg" alt="Umer Nadeem" class="profile-img">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" aria-label="Umer Nadeem, home"><span class="logo-mark">UN</span><span class="logo-text">Umer Nadeem</span></a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark theme">
+          <svg class="ic ic-sun"><use href="#i-sun"/></svg><svg class="ic ic-moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cta" href="Umer%20Nadeem%20Resume.pdf" download><svg class="ic"><use href="#i-download"/></svg>Résumé</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
 
-        <!-- Skills Section -->
-        <section class="skills section" id="skills">
-            <div class="container reveal">
-                <h2 class="section-title">Technical Arsenal</h2>
-                <div class="skills-container grid">
-                    
-                    <div class="skills-card glass-panel reveal fade-up">
-                        <h3 class="skills-title"><i class='bx bx-code-curly'></i> Languages</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Dart</span>
-                            <span class="skill-tag">JavaScript</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">C++</span>
-                        </div>
-                    </div>
+  <main id="top">
 
-                    <div class="skills-card glass-panel reveal fade-up delay-1">
-                        <h3 class="skills-title"><i class='bx bx-layer'></i> Frameworks</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag accent">Flutter</span>
-                            <span class="skill-tag">React Native</span>
-                        </div>
-                    </div>
-
-                    <div class="skills-card glass-panel reveal fade-up delay-2">
-                        <h3 class="skills-title"><i class='bx bx-sitemap'></i> Architecture</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Provider</span>
-                            <span class="skill-tag">Riverpod</span>
-                            <span class="skill-tag">Clean Architecture</span>
-                            <span class="skill-tag">MVVM</span>
-                        </div>
-                    </div>
-
-                    <div class="skills-card glass-panel reveal fade-up delay-3">
-                        <h3 class="skills-title"><i class='bx bx-server'></i> Backend & Tools</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Firebase (Auth, Firestore, Cloud Functions)</span>
-                            <span class="skill-tag">REST APIs</span>
-                            <span class="skill-tag">OAuth</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">Android Studio / Xcode</span>
-                            <span class="skill-tag">Testing (Unit, Widget, Integration)</span>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section class="experience section" id="experience">
-            <div class="container reveal">
-                <h2 class="section-title">Where I've Worked</h2>
-                <div class="timeline">
-                    <!-- Mobizion -->
-                    <div class="timeline-item reveal fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-panel">
-                            <h3 class="timeline-title">Software Engineer (Application Development) <span>@ Mobizion</span></h3>
-                            <span class="timeline-date">Nov 2023 – Present</span>
-                            <ul class="timeline-list">
-                                <li>Built <strong>TryWear</strong> (AI virtual try-on) and <strong>ObjectsAI</strong> (AI photo editor), both live on Google Play and the App Store: Flutter apps with a Cloudflare Worker API (TypeScript), Firebase, in-app purchases and push notifications.</li>
-                                <li>Led feature development for a comprehensive <strong>Life Coaching</strong> app: created modular UI components, session scheduling, and real-time chat integrations utilizing Firebase.</li>
-                                <li>Engineered offline-friendly data sync & optimistic UI patterns to significantly improve operational responsiveness.</li>
-                                <li>Collaborated directly with designers to release accessible and adaptive screens across responsive dimensions, substantially reducing application crashes and memory leaks.</li>
-                                <li>Handled seamless deployment and robust iteration of Play Store and App Store listings based on evolving user feedback.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- LogicLeaps -->
-                    <div class="timeline-item reveal fade-up delay-1">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-panel">
-                            <h3 class="timeline-title">Mobile App Developer <span>@ LogicLeaps (Remote)</span></h3>
-                            <span class="timeline-date">May 2025 – Aug 2025</span>
-                            <ul class="timeline-list">
-                                <li>Headed the development of the <strong>Zed App</strong>, an AI-powered Image Editing utility featuring background removal, AI hairstyle transformations, and image enhancement.</li>
-                                <li>Architected a modular structure accompanied by scalable UI components, improving maintainability and significantly accelerating feature delivery.</li>
-                                <li>Optimized robust lists and media playback, constructing real-time operations to completely reduce jank.</li>
-                                <li>Collaborated extensively with backend teams scaling high-performance AI processing pipelines for high-volume endpoints and download workflows.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects section" id="projects">
-            <div class="container reveal">
-                <h2 class="section-title">Some Things I've Built</h2>
-                
-                <!-- Major Project 0 (TryWear) -->
-                <div class="project-showcase reveal fade-up">
-                    <div class="project-content">
-                        <p class="project-overline">Featured Project</p>
-                        <h3 class="project-title">TryWear — AI Virtual Try-On</h3>
-                        <div class="project-description glass-panel">
-                            <p>An AI clothes-changer app: users upload a photo and see themselves wearing a chosen garment. Live on Google Play and the App Store.</p>
-                            <p>200+ commits across the Flutter app (Provider, go_router), its Cloudflare Worker API in TypeScript and Firebase (Auth, App Check, Crashlytics, FCM): gem-based in-app purchases, offline-safe generation and charging, saved user models, plus unit and widget tests.</p>
-                        </div>
-                        <ul class="project-tech-list">
-                            <li>Flutter</li>
-                            <li>Cloudflare Workers</li>
-                            <li>TypeScript</li>
-                            <li>Firebase</li>
-                            <li>In-App Purchases</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.mobizio.trywear" target="_blank" aria-label="Play Store"><i class='bx bxl-play-store'></i></a>
-                            <a href="https://apps.apple.com/us/app/ai-clothes-changer-trywear/id6794342263" target="_blank" aria-label="App Store"><i class='bx bxl-apple'></i></a>
-                        </div>
-                    </div>
-                    <div class="project-image project-mockups">
-                        <div class="mockup-img hover-scale" style="max-width:190px"><img src="assets/trywear-mockup-1.jpg" alt="TryWear app screen 1"></div>
-                        <div class="mockup-img hover-scale" style="max-width:190px"><img src="assets/trywear-mockup-2.jpg" alt="TryWear app screen 2"></div>
-                        <div class="mockup-img hover-scale" style="max-width:190px"><img src="assets/trywear-mockup-3.jpg" alt="TryWear app screen 3"></div>
-                    </div>
-                </div>
-
-                <!-- Major Project 1 -->
-                <div class="project-showcase reverse reveal fade-up">
-                    <div class="project-content">
-                        <p class="project-overline">Featured Project</p>
-                        <h3 class="project-title">ObjectsAI — Magic Eraser</h3>
-                        <div class="project-description glass-panel">
-                            <p>A full-featured AI photo editing platform mapping extensive backend capabilities for users to effortlessly remove objects, watermarks, replace backgrounds, and apply AI-powered retouching.</p>
-                            <p>Optimized massive media handlers and parallel image processing architectures to streamline latency. Developed tools expanding to AI clothing changes and cartoonization logic dynamically.</p>
-                        </div>
-                        <ul class="project-tech-list">
-                            <li>Flutter</li>
-                            <li>AI Architecture</li>
-                            <li>Android</li>
-                            <li>iOS</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.mobizion.objects.ai.eraser" target="_blank" aria-label="Play Store"><i class='bx bxl-play-store'></i></a>
-                            <a href="https://apps.apple.com/us/app/object-remover-and-ai-retouch/id6757428586" target="_blank" aria-label="App Store"><i class='bx bxl-apple'></i></a>
-                        </div>
-                    </div>
-                    <div class="project-image project-mockups">
-                        <div class="mockup-img hover-scale"><img src="assets/objectsai-mockup-1.jpg" alt="ObjectsAI UI screen 1"></div>
-                        <div class="mockup-img hover-scale"><img src="assets/objectsai-mockup-2.jpg" alt="ObjectsAI UI screen 2"></div>
-                    </div>
-                </div>
-
-                <!-- Major Project 2 -->
-                <div class="project-showcase reveal fade-up">
-                    <div class="project-content">
-                        <p class="project-overline">Featured Project</p>
-                        <h3 class="project-title">Life Coaching Platform</h3>
-                        <div class="project-description glass-panel">
-                            <p>Platform for AI coaching interfaces, robust real-time chats, comprehensive habit tracking algorithms, and integrated dashboards monitoring active progressions efficiently.</p>
-                            <p>Handled entire authentication pathways and scheduled task synchronization directly connected with a resilient Firebase backend infrastructure running on production.</p>
-                        </div>
-                        <ul class="project-tech-list">
-                            <li>Flutter</li>
-                            <li>Firebase Auth/Firestore</li>
-                            <li>WebSockets</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.mobizion.coach" target="_blank" aria-label="Play Store"><i class='bx bxl-play-store'></i></a>
-                            <a href="https://apps.apple.com/us/app/daily-routine-planner-coach/id6745252758" target="_blank" aria-label="App Store"><i class='bx bxl-apple'></i></a>
-                        </div>
-                    </div>
-                    <div class="project-image project-mockups">
-                        <div class="mockup-img hover-scale"><img src="assets/life-coaching-mockup-1.jpg" alt="Life Coaching UI screen 1"></div>
-                        <div class="mockup-img hover-scale"><img src="assets/ife-coaching-mockup-2.jpg" alt="Life Coaching UI screen 2"></div>
-                    </div>
-                </div>
-
-                <!-- Major Project 3 (Zed App) -->
-                <div class="project-showcase reverse reveal fade-up zed-app-showcase">
-                    <div class="project-content">
-                        <p class="project-overline">Featured Project</p>
-                        <h3 class="project-title">Zed App</h3>
-                        <div class="project-description glass-panel">
-                            <p>State-of-the-art AI image rendering utility equipped with rapid generation frameworks seamlessly resolving background replacements.</p>
-                            <p>Implemented modular responsive interfaces that handle vast sets of customizable options and high-fidelity AI tools gracefully.</p>
-                        </div>
-                        <ul class="project-tech-list">
-                            <li>Flutter</li>
-                            <li>Scalable AI Backend</li>
-                            <li>Image Processing</li>
-                        </ul>
-                        <div class="project-links">
-                            <span class="project-note">Formerly on Google Play</span>
-                        </div>
-                    </div>
-                    <div class="project-image project-mockups">
-                        <div class="mockup-img hover-scale"><img src="assets/zed-mockup-1.jpeg" alt="Zed App UI screen 1"></div>
-                        <div class="mockup-img hover-scale"><img src="assets/zed-mockup-2.jpeg" alt="Zed App UI screen 2"></div>
-                    </div>
-                </div>
-
-                <!-- Other Projects Grid -->
-                <h3 class="subsection-title reveal">Other Noteworthy Projects</h3>
-                <div class="projects-grid">
-
-                    <div class="project-card glass-panel reveal fade-up delay-1">
-                        <div class="project-top">
-                            <div class="folder-icon"><i class='bx bx-folder'></i></div>
-                        </div>
-                        <h4 class="card-title">Data Extractor</h4>
-                        <p class="card-description">An optimized OCR-based scanner designed to directly transcribe comprehensive texts from native documents optimizing massive pipelines.</p>
-                        <ul class="card-tech">
-                            <li>Flutter</li>
-                            <li>OCR APIs</li>
-                        </ul>
-                    </div>
-
-                    <div class="project-card glass-panel reveal fade-up delay-2">
-                        <div class="project-top">
-                            <div class="folder-icon"><i class='bx bx-folder'></i></div>
-                        </div>
-                        <h4 class="card-title">Voice Extractor</h4>
-                        <p class="card-description">Accessible TTS utility leveraging complex XML-based directives adjusting specific tonal voices efficiently rendering realistic playback architectures.</p>
-                        <ul class="card-tech">
-                            <li>Flutter</li>
-                            <li>Text-to-Speech</li>
-                            <li>XML Parser</li>
-                        </ul>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="contact section" id="contact">
-            <div class="container reveal">
-                <p class="section-title">What's Next?</p>
-                <h2 class="contact-title">Get In Touch</h2>
-                <p class="contact-description">
-                    I'm currently open to new opportunities and exciting projects. Whether you have a question, a potential collaboration, or just want to say hi, my inbox is always open and I’ll try my best to get back to you!
-                </p>
-                <a href="mailto:umernadeam@gmail.com" class="btn btn-outline contact-btn">Say Hello</a>
-                
-                <div class="contact-info-direct">
-                    <p>Gujranwala, Pakistan  |  +92 306 9457225</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-social">
-                <a href="https://www.linkedin.com/in/umery/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
-                <a href="mailto:umernadeam@gmail.com"><i class='bx bx-envelope' ></i></a>
-            </div>
-            <p class="footer-copy">
-                Designed & Built by Umer Nadeem.
-            </p>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status reveal"><span class="dot"></span>Open to Flutter roles · UAE, Saudi Arabia, Singapore, Europe · relocation-ready</p>
+          <h1 class="reveal">I build <span class="grad">AI-powered</span> mobile apps in Flutter.</h1>
+          <p class="lead reveal">I'm Umer Nadeem, a software engineer with 3 years of experience taking apps from the first screen to the store release. Three of my apps are live on Google Play and the App Store.</p>
+          <div class="cta reveal">
+            <a class="btn btn-primary" href="#work">See my work</a>
+            <a class="btn btn-ghost" href="Umer%20Nadeem%20Resume.pdf" download><svg class="ic"><use href="#i-download"/></svg>Download résumé</a>
+          </div>
+          <div class="socials reveal">
+            <a href="https://www.linkedin.com/in/umery/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+            <a href="https://github.com/umeree" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+            <a href="mailto:umernadeam@gmail.com" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a>
+            <span class="loc"><svg class="ic"><use href="#i-pin"/></svg>Gujranwala, Pakistan</span>
+          </div>
         </div>
-    </footer>
 
-    <!-- Main JavaScript -->
-    <script src="script.js"></script>
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="phone phone-back"><img src="assets/trywear-mockup-2.jpg" alt=""></div>
+          <div class="phone phone-front"><img src="assets/trywear-mockup-1.jpg" alt=""></div>
+          <div class="float-card fc-1"><strong>3</strong><span>apps live on<br>both stores</span></div>
+          <div class="float-card fc-2"><span class="chip-dot"></span>Flutter · Firebase · Cloudflare</div>
+        </div>
+      </div>
+
+      <!-- Numbers -->
+      <div class="wrap">
+        <ul class="stats reveal">
+          <li><strong>3 yrs</strong><span>professional Flutter</span></li>
+          <li><strong>3</strong><span>apps on Play &amp; App Store</span></li>
+          <li><strong>600+</strong><span>organic downloads (Habit Tracker)</span></li>
+          <li><strong>200+</strong><span>commits on TryWear</span></li>
+          <li><strong>30%</strong><span>faster load on key flows</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Apps people actually use</h2>
+          <p class="sub">Consumer AI apps I built end to end: UI, state management, back-end integration, in-app purchases and store release.</p>
+        </div>
+
+        <!-- TryWear -->
+        <article class="case case-feature reveal">
+          <div class="case-copy">
+            <div class="case-meta"><span class="tag tag-live">Live</span><span>Mobizion · 2026</span></div>
+            <h3>TryWear <span class="muted">— AI virtual try-on</span></h3>
+            <p>Users upload a photo and see themselves wearing a chosen garment. I made 200+ commits across the Flutter app, its Cloudflare Worker API and Firebase.</p>
+            <ul class="bullets">
+              <li>Gem-based in-app purchases with offline-safe generation and charging</li>
+              <li>Firebase Auth, App Check, Crashlytics and FCM push notifications</li>
+              <li>Saved user models, plus unit and widget tests and device QA</li>
+            </ul>
+            <ul class="tech"><li>Flutter</li><li>Provider</li><li>go_router</li><li>TypeScript</li><li>Cloudflare Workers</li><li>Firebase</li></ul>
+            <div class="store-links">
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.mobizio.trywear" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg>Google Play</a>
+              <a class="store" href="https://apps.apple.com/us/app/ai-clothes-changer-trywear/id6794342263" target="_blank" rel="noopener"><svg class="ic"><use href="#i-apple"/></svg>App Store</a>
+            </div>
+          </div>
+          <div class="case-media phones">
+            <div class="phone"><img src="assets/trywear-mockup-1.jpg" alt="TryWear: see any outfit on your own photo" loading="lazy"></div>
+            <div class="phone"><img src="assets/trywear-mockup-2.jpg" alt="TryWear: add your photo and pick an outfit" loading="lazy"></div>
+            <div class="phone"><img src="assets/trywear-mockup-3.jpg" alt="TryWear: upload a clothing photo" loading="lazy"></div>
+          </div>
+        </article>
+
+        <div class="case-grid">
+          <!-- ObjectsAI -->
+          <article class="case reveal">
+            <div class="case-media shot"><img src="assets/objectsai-mockup-1.jpg" alt="ObjectsAI app screens" loading="lazy"></div>
+            <div class="case-copy">
+              <div class="case-meta"><span class="tag tag-live">Live</span><span>Mobizion · 2025–26</span></div>
+              <h3>ObjectsAI <span class="muted">— object remover &amp; AI retouch</span></h3>
+              <p>AI photo editor that removes objects and watermarks, replaces backgrounds and retouches photos. I built Android subscriptions, OneSignal and local notifications, Firebase integration, rate limiting, analytics, and the cartoonize and background-canvas features.</p>
+              <ul class="tech"><li>Flutter</li><li>Firebase</li><li>Subscriptions</li><li>OneSignal</li></ul>
+              <div class="store-links">
+                <a class="store" href="https://play.google.com/store/apps/details?id=com.mobizion.objects.ai.eraser" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg>Google Play</a>
+                <a class="store" href="https://apps.apple.com/us/app/object-remover-and-ai-retouch/id6757428586" target="_blank" rel="noopener"><svg class="ic"><use href="#i-apple"/></svg>App Store</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Habit Tracker -->
+          <article class="case reveal">
+            <div class="case-media shot"><img src="assets/life-coaching-mockup-1.jpg" alt="Habit Tracker and Life Coaching app screens" loading="lazy"></div>
+            <div class="case-copy">
+              <div class="case-meta"><span class="tag tag-live">Live</span><span>Mobizion · 2024–now</span></div>
+              <h3>Habit Tracker <span class="muted">— AI life coaching</span></h3>
+              <p>Habit and routine planner with 600+ organic downloads. I designed its AI chatbot, which coaches users based on their goal progress, and built session scheduling and real-time chat on Firebase.</p>
+              <ul class="tech"><li>Flutter</li><li>Firebase Auth</li><li>Firestore</li><li>LLM API</li></ul>
+              <div class="store-links">
+                <a class="store" href="https://play.google.com/store/apps/details?id=com.mobizion.coach" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg>Google Play</a>
+                <a class="store" href="https://apps.apple.com/us/app/daily-routine-planner-coach/id6745252758" target="_blank" rel="noopener"><svg class="ic"><use href="#i-apple"/></svg>App Store</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Zed -->
+          <article class="case reveal">
+            <div class="case-media shot"><img src="assets/zed-mockup-1.jpeg" alt="Zed AI image editor screens" loading="lazy"></div>
+            <div class="case-copy">
+              <div class="case-meta"><span class="tag">Past</span><span>LogicLeaps · 2025</span></div>
+              <h3>Zed <span class="muted">— AI image editor</span></h3>
+              <p>Led development of an AI image editor: background removal, style transfer, object erasing and AI hairstyle changes through third-party AI APIs, with API usage and UI tuned for low latency.</p>
+              <ul class="tech"><li>Flutter</li><li>AI APIs</li><li>Image processing</li></ul>
+              <p class="note">Formerly on Google Play</p>
+            </div>
+          </article>
+
+          <!-- Smaller projects -->
+          <article class="case case-list reveal">
+            <div class="case-copy">
+              <div class="case-meta"><span>More projects</span></div>
+              <ul class="mini">
+                <li>
+                  <h4>Lively GO</h4>
+                  <p>Live-streaming app with real-time chat, viewer statistics and social features. Final-year project, grade A.</p>
+                  <span class="mini-tech">React Native · Node.js</span>
+                </li>
+                <li>
+                  <h4>Data Extractor</h4>
+                  <p>OCR scanner that turns photos of documents into editable text.</p>
+                  <span class="mini-tech">Flutter · OCR APIs</span>
+                </li>
+                <li>
+                  <h4>Voice Extractor</h4>
+                  <p>Text-to-speech utility with adjustable voices.</p>
+                  <span class="mini-tech">Flutter · TTS · XML</span>
+                </li>
+              </ul>
+              <a class="text-link" href="https://github.com/umeree" target="_blank" rel="noopener">More on GitHub <svg class="ic"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Where I've worked</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal">
+            <div class="tl-when">Nov 2023 — Present</div>
+            <div class="tl-body">
+              <h3>Software Engineer (Application Development) <span class="at">· Mobizion, Sialkot</span></h3>
+              <ul>
+                <li>Build the company's consumer AI apps in Flutter/Dart for iOS and Android, from UI and state management to back-end integration, in-app purchases, analytics and store release.</li>
+                <li>Shipped TryWear, ObjectsAI and Habit Tracker, all live on Google Play and the App Store.</li>
+                <li>Cut load time of key user flows by 30%; work in Agile sprints with design and QA.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="tl-when">May — Aug 2025</div>
+            <div class="tl-body">
+              <h3>Mobile App Developer <span class="at">· LogicLeaps (remote)</span></h3>
+              <ul>
+                <li>Led development of Zed, an AI image editor in Flutter, integrating third-party AI APIs for background removal, style transfer and hairstyle changes.</li>
+                <li>Optimised API usage and the mobile UI to keep latency low.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="tl-when">Jul — Sep 2023</div>
+            <div class="tl-body">
+              <h3>Web Developer <span class="at">· Vyla Studios, Islamabad</span></h3>
+              <ul>
+                <li>Built responsive front-end interfaces (HTML, CSS, JavaScript) and integrated back-end APIs and databases.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>What I work with</h2>
+        </div>
+        <div class="bento">
+          <div class="cell cell-wide reveal">
+            <h3>Mobile</h3>
+            <ul class="pills"><li class="hl">Flutter</li><li class="hl">Dart</li><li>Provider</li><li>Riverpod</li><li>go_router</li><li>React Native</li><li>In-app purchases &amp; subscriptions</li><li>FCM &amp; OneSignal</li><li>Play &amp; App Store release</li></ul>
+          </div>
+          <div class="cell reveal">
+            <h3>Back end</h3>
+            <ul class="pills"><li>Firebase (Auth, Firestore, App Check, Crashlytics)</li><li>Cloudflare Workers</li><li>Node.js</li><li>REST APIs</li></ul>
+          </div>
+          <div class="cell reveal">
+            <h3>Languages</h3>
+            <ul class="pills"><li>Dart</li><li>TypeScript</li><li>JavaScript</li><li>C++</li><li>Python</li><li>Java</li><li>SQL</li></ul>
+          </div>
+          <div class="cell reveal">
+            <h3>AI integration</h3>
+            <ul class="pills"><li>LLM APIs (chatbots)</li><li>Image-processing APIs</li><li>TensorFlow</li><li>PyTorch</li></ul>
+          </div>
+          <div class="cell reveal">
+            <h3>Practices</h3>
+            <ul class="pills"><li>Clean Architecture</li><li>MVVM</li><li>Unit &amp; widget tests</li><li>Amplitude analytics</li><li>Git</li><li>Agile / Scrum</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="wrap about">
+        <div class="about-photo reveal"><img src="assets/Umer.jpg" alt="Portrait of Umer Nadeem" loading="lazy"></div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">About</p>
+          <h2>Hi, I'm Umer.</h2>
+          <p>I enjoy turning AI capabilities into mobile apps that feel fast and simple. Most of my work is consumer apps: the kind where a smooth purchase flow, a quick first result and a crash-free release matter as much as the model behind them.</p>
+          <p>I hold a 4-year BS in Computer Science from COMSATS University Islamabad (English-taught), where I served as General Manager of the ACM student chapter. I'm now looking for a Flutter role abroad and am ready to relocate on an employer-sponsored work visa.</p>
+          <div class="facts">
+            <div><span>Education</span><strong>BS Computer Science, COMSATS (2019–2023)</strong></div>
+            <div><span>Languages</span><strong>English (professional) · Urdu (native)</strong></div>
+            <div><span>Certifications</span><strong>Algorithmic Toolbox (UC San Diego) · AI Engineering (Udemy) · Data Science in Python (U. Michigan) · TensorFlow (DeepLearning.AI)</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something people use.</h2>
+          <p>I'm open to Flutter and mobile roles, and happy to talk about relocation and visa sponsorship. The quickest way to reach me is email.</p>
+          <div class="cta">
+            <a class="btn btn-primary btn-lg" href="mailto:umernadeam@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>umernadeam@gmail.com</a>
+            <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/umery/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
+          <p class="small">+92 306 9457225 · Gujranwala, Pakistan</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Umer Nadeem</span>
+      <span class="footer-links">
+        <a href="https://www.linkedin.com/in/umery/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/umeree" target="_blank" rel="noopener">GitHub</a>
+        <a href="Umer%20Nadeem%20Resume.pdf" download>Résumé</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
