@@ -123,11 +123,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @keyframes float { 50% { transform: translateY(-10px); } }
 
 /* stats */
-.stats { margin-top: 56px; display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
-.stats li { padding: 22px 22px; display: flex; flex-direction: column; gap: 4px; }
-.stats li + li { border-left: 1px solid var(--line); }
-.stats strong { font-family: var(--display); font-size: 30px; letter-spacing: -0.02em; }
-.stats span { font-size: 13.5px; color: var(--muted); line-height: 1.35; }
+.stats { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.stats li { display: flex; flex-direction: column; gap: 6px; }
+.stats strong { font-family: var(--display); font-size: clamp(48px, 6vw, 72px); line-height: 1; letter-spacing: -0.03em;
+  background: linear-gradient(100deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stats span { font-size: 15.5px; color: var(--muted); max-width: 220px; }
 
 /* ---------- sections ---------- */
 .section { padding: 110px 0; }
@@ -243,9 +243,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero-visual { height: 470px; max-width: 520px; margin: 0 auto; width: 100%; }
   .hero-visual .phone { width: 200px; }
   .phone-front { right: 60px; } .phone-back { right: 220px; }
-  .stats { grid-template-columns: repeat(3, 1fr); }
-  .stats li:nth-child(4) { border-left: 0; }
-  .stats li:nth-child(n+4) { border-top: 1px solid var(--line); }
   .case-feature { grid-template-columns: 1fr; }
   .bento { grid-template-columns: 1fr 1fr; }
 }
@@ -267,11 +264,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero-visual .phone { width: 165px; }
   .phone-front { right: 24px; } .phone-back { right: 160px; top: 60px; }
   .fc-1 { left: 0; bottom: 60px; } .fc-2 { display: none; }
-  .stats { grid-template-columns: 1fr 1fr; }
-  .stats li { border-left: 0 !important; border-top: 1px solid var(--line); }
-  .stats li:nth-child(-n+2) { border-top: 0; }
-  .stats li:nth-child(even) { border-left: 1px solid var(--line) !important; }
-  .stats li:last-child { grid-column: span 2; }
+  .stats { gap: 16px; } .stats span { font-size: 13.5px; }
   .bento { grid-template-columns: 1fr; }
   .cell-wide { grid-column: auto; }
   .case-copy, .case-feature .case-copy { padding: 24px; }
